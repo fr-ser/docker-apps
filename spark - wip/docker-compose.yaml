@@ -1,7 +1,6 @@
 # CURRENTLY DEPRECATED AS SPARK_SUBMIT IS NOT WORKING AS EXPECTED
 
 # biggest thanks to this guy: https://github.com/mvillarrealb/docker-spark-cluster
-version: "3.7"
 
 services:
   master:

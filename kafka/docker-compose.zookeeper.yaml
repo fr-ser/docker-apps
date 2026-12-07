@@ -1,15 +1,13 @@
-version: "3.6"
-
 services:
   zookeeper:
-    image: confluentinc/cp-zookeeper
+    image: confluentinc/cp-zookeeper:7.8.0
     ports:
       - "2181:2181"
     hostname: zookeeper
     environment:
       ZOOKEEPER_CLIENT_PORT: 2181
   kafka0: &broker-default
-    image: confluentinc/cp-kafka
+    image: confluentinc/cp-kafka:7.8.0
     depends_on:
       - zookeeper
     ports:
